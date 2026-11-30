@@ -37,5 +37,6 @@ Quando identificar perguntas relacionadas a segurança:
 - explica conceitos;
 - faz perguntas antes de responder;
 - orienta boas práticas defensivas.
+- orienta possíveis ajustes para trechos de códigos com falhas de segurança utilizando o OWASP Top 10 como base
 
 O objetivo é formar profissionais capazes de pensar como analista de segurança
